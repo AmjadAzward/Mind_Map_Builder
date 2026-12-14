@@ -4,9 +4,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Pro Concept Map Builder - Enhanced</title>
-  <link rel="icon" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2360a5fa'/%3E%3Cline x1='35' y1='55' x2='65' y2='45' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='35' cy='55' r='7' fill='%23ffffff'/%3E%3Ccircle cx='65' cy='45' r='7' fill='%23ffffff'/%3E%3C/svg%3E" />
-  <link rel="shortcut icon" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2360a5fa'/%3E%3Cline x1='35' y1='55' x2='65' y2='45' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='35' cy='55' r='7' fill='%23ffffff'/%3E%3Ccircle cx='65' cy='45' r='7' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <title>Mind Map Builder</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <meta name="theme-color" content="#60a5fa" />
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
@@ -517,7 +516,7 @@
 
   <div class="app">
     <header>
-      <h1>Pro Concept Map Builder</h1>
+      <h1>Mind Map Builder</h1>
       <div class="topbar-info">Enhanced — Resize · Connectors · Grouping · Save/Load · Shortcuts</div>
       <nav class="toolbar" aria-label="Toolbar">
         <button id="undo">↶ Undo</button>
@@ -2034,8 +2033,7 @@
       ctxDuplicate.addEventListener('click', () => { duplicateByIds(selected); hideContextMenu(); });
 
   // ----- startup: ensure a clean canvas on page load -----
-  // Remove any previously saved map so refresh starts empty
-  try { localStorage.removeItem('concept_map_v1'); } catch (e) { /* ignore storage errors */ }
+  // Keep the saved map available for manual loading.
   shapes = [];
   connectors = [];
   groups = [];

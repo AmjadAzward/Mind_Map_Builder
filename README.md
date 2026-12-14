@@ -1,81 +1,43 @@
-# Mind Map Builder
+<div align="center">
 
+![Mind Map Builder](assets/banner.svg)
 
-An advanced web-based concept map builder designed for creating, connecting, and customizing shapes with an intuitive drag-and-drop interface. Includes features like grouping, resizing, connectors, undo/redo, and saving/loading maps.
+[![Live on Vercel](https://img.shields.io/badge/Live_on-Vercel-101935?style=for-the-badge&logo=vercel&logoColor=white)](https://mind-map-builder-omega.vercel.app/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![SVG](https://img.shields.io/badge/SVG-087F83?style=for-the-badge&logo=svg&logoColor=white)
 
-<img width="1901" height="915" alt="Screenshot 2025-11-08 003406" src="https://github.com/user-attachments/assets/cd7a51ef-6491-49e4-8ced-44835ca63ba2" />
+**Build a mind map in your browser and export it as an image or an editable file.**
 
----
+[Open the editor](https://mind-map-builder-omega.vercel.app/) · [Create a map](#create-a-map) · [Run locally](#run-locally)
 
-## Features
+</div>
 
-- **Shape Palette**: Drag and drop shapes like Rectangle, Ellipse, Circle, Diamond, Triangle, and Note onto the canvas.
-- **Inspector Panel**: Customize selected shape properties:
-  - Label, Fill Color, Border Color
-  - Font Size, Weight, Style, Family, and Color
-  - Border Width, Opacity
-- **Connectors**: Easily connect shapes with arrows using anchor points.
-- **Grouping & Ungrouping**: Group multiple shapes together or separate them.
-- **Undo/Redo**: Easily revert or redo actions.
-- **Copy, Paste, Duplicate, Delete**: Efficiently manipulate selected shapes.
-- **Zoom & Pan**: Zoom in/out and pan the canvas.
-- **Save & Load**:
-  - Save and load maps from local storage.
-  - Import/export JSON files for sharing.
-- **Export Options**: Export your concept map as SVG or PNG.
-- **Context Menu**: Right-click options for quick actions on selected shapes.
+## Create a map
 
----
+1. Drag a shape or note from the palette onto the canvas.
+2. Select it and use the inspector to edit the label, colors and typography.
+3. Drag between anchor points to connect ideas. Group related shapes to move them together.
 
-## Getting Started
+![Editor showing the shape palette, canvas and inspector](https://github.com/user-attachments/assets/cd7a51ef-6491-49e4-8ced-44835ca63ba2)
 
-1. Clone or download this repository.
-2. Open `index.html` in your browser.
-3. Use the **Shapes Palette** to add shapes to the canvas.
-4. Select a shape to view and edit its properties in the **Inspector Panel**.
-5. Connect shapes by clicking anchor points.
-6. Save your work locally or export it as JSON, SVG, or PNG.
+## Save and share
 
----
+| Goal | How to do it |
+| --- | --- |
+| Continue later | **Save to Local** replaces the previous save. The editor opens on a blank canvas. Use **Load** to restore the map in the same browser at the same address. |
+| Move between devices or between localhost and Vercel | Export **JSON** and import the file in the other editor. |
+| Share an image | Export **PNG** for slides or **SVG** for a graphic that stays sharp when resized. |
 
-## Keyboard Shortcuts
+## Run locally
 
-| Action           | Shortcut                 |
-|-----------------|--------------------------|
-| Undo             | Ctrl + Z                 |
-| Redo             | Ctrl + Y / Ctrl + Shift + Z |
-| Delete Selected  | Delete                   |
-| Copy             | Ctrl + C                 |
-| Paste            | Ctrl + V                 |
+Clone the repository and start a static server with Python 3.
 
----
+```sh
+git clone https://github.com/AmjadAzward/Mind_Map_Builder.git
+cd Mind_Map_Builder
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-## File Structure
-
-- `index.html` — Main HTML file containing UI and script.
-- Inline CSS — Styling for dark mode, panels, buttons, and canvas.
-- Inline JS — Logic for shapes, connectors, grouping, undo/redo, inspector, export, and canvas interaction.
-
----
-
-## Technologies
-
-- HTML5, CSS3, JavaScript
-- SVG for canvas rendering
-- Local storage for saving maps
-- Modern CSS for dark-themed UI
-
----
-
-## Notes
-
-- Canvas supports snapping to a 20px grid.
-- Connectors dynamically attach to nearest anchor points.
-- Inspector updates automatically when a single shape is selected.
-- Undo/Redo functionality tracks shape, connector, and group changes.
-
----
-
-## License
-
-This project is open-source and free to use. You can modify it as needed for personal or educational projects.
+Open [127.0.0.1:8000](http://127.0.0.1:8000/). The editor, styles and JavaScript are in `index.html`. Keep `favicon.svg` beside it. Vercel serves these files directly from the repository root without a build step.
