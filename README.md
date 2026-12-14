@@ -16,17 +16,20 @@
 
 ## Create a map
 
-1. Drag a shape or note from the palette onto the canvas.
-2. Select it and use the inspector to edit the label, colors and typography.
-3. Drag between anchor points to connect ideas. Group related shapes to move them together.
+1. Choose a shape to add it in the center, or drag one from the palette. On smaller screens, tap **+ Shapes**.
+2. Select a shape and use the inspector to change its label and colors. On smaller screens, tap **Edit**.
+3. Drag a side handle to another shape to connect them. Drag a corner to resize.
+4. Drag the background to pan. Use **+** and **−** to zoom or **Fit** to see the whole map.
 
-![Editor showing the shape palette, canvas and inspector](https://github.com/user-attachments/assets/cd7a51ef-6491-49e4-8ced-44835ca63ba2)
+To group ideas, enable multi-select in **Tools**, select the shapes and choose **Group Selected** in the inspector.
+
+![Product launch map in the desktop editor](assets/editor.png)
 
 ## Save and share
 
 | Goal | How to do it |
 | --- | --- |
-| Continue later | **Save to Local** replaces the previous save. The editor opens on a blank canvas. Use **Load** to restore the map in the same browser at the same address. |
+| Continue later | **Save** replaces the previous save. The editor opens on a blank canvas. Use **File → Load saved map** to restore the map in the same browser at the same address. |
 | Move between devices or between localhost and Vercel | Export **JSON** and import the file in the other editor. |
 | Share an image | Export **PNG** for slides or **SVG** for a graphic that stays sharp when resized. |
 
